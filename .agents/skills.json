@@ -1,0 +1,20 @@
+{
+  "entries": [
+    {
+      "path": "plugins/vertical-plugins/equity-research/skills"
+    },
+    {
+      "path": "plugins/vertical-plugins/financial-analysis/skills",
+      "include_only": [
+        "dcf-model",
+        "comps-analysis",
+        "3-statement-model",
+        "competitive-analysis",
+        "audit-xls",
+        "clean-data-xls",
+        "xlsx-author",
+        "pptx-author"
+      ]
+    }
+  ]
+}
